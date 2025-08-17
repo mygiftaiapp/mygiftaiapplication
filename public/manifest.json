@@ -1,0 +1,101 @@
+{
+  "name": "هديتي - تطبيق الهدايا الذكي",
+  "short_name": "هديتي",
+  "description": "تطبيق الهدايا الذكي مع مساعد الذكاء الاصطناعي لاختيار أفضل الهدايا",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1625",
+  "theme_color": "#8B5CF6",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["shopping", "lifestyle", "social"],
+  "icons": [
+    {
+      "src": "/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "مساعد اختيار الهدية",
+      "short_name": "GiftGPT",
+      "description": "استخدم الذكاء الاصطناعي لاختيار الهدية المثالية",
+      "url": "/gift-assistant",
+      "icons": [{ "src": "/shortcut-giftgpt.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "المتاجر",
+      "short_name": "المتاجر",
+      "description": "تصفح جميع المتاجر والمحلات",
+      "url": "/stores",
+      "icons": [{ "src": "/shortcut-stores.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "طلباتي",
+      "short_name": "الطلبات",
+      "description": "تتبع حالة طلباتك",
+      "url": "/orders",
+      "icons": [{ "src": "/shortcut-orders.png", "sizes": "96x96" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-mobile-1.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/screenshot-desktop-1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ]
+}
